@@ -1,6 +1,6 @@
 // Keeps Pit Doctor working with no signal. Page files: newest copy when online, saved copy when not.
 // The robot model is big and rarely changes, so its saved copy is used first; raise MODEL when it changes.
-const APP = "pitdoctor-app-v1", MODEL = "pitdoctor-model-v1";
+const APP = "pitdoctor-app-v2", MODEL = "pitdoctor-model-v1";
 const FILES = ["./", "./app.css", "./app.js", "./manifest.webmanifest", "./icon-192.png"];
 const ROBOT = "./robots/manta.glb";
 self.addEventListener("install", (e) => {
